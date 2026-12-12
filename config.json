@@ -1,0 +1,23 @@
+{
+  "bot_token": "PUT_YOUR_TOKEN_HERE",
+  "owner_ids": [],
+  "app": {
+    "pkg": "com.miyi.luckyunscrew"
+  },
+  "device": {
+    "serial": null
+  },
+  "play": {
+    "delay": 0.45,
+    "taps_min": 3,
+    "taps_max": 8,
+    "popup_every": 6,
+    "minutes": 60,
+    "dry_run": false
+  },
+  "account": {
+    "phone": "",
+    "logged_in": false,
+    "last_login": null
+  }
+}
